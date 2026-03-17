@@ -1,5 +1,9 @@
 # PULSE-Gemini
 
+[![PyPI version](https://badge.fury.io/py/pulse-gemini.svg)](https://pypi.org/project/pulse-gemini/)
+[![PyPI downloads](https://img.shields.io/pypi/dm/pulse-gemini.svg)](https://pypi.org/project/pulse-gemini/)
+[![License](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](LICENSE)
+
 **Google Gemini adapter for PULSE Protocol — talk to Gemini with semantic messages.**
 
 Same interface as pulse-openai and pulse-anthropic — swap provider in one line. Zero Gemini boilerplate. Uses the new `google-genai` SDK (recommended by Google).
